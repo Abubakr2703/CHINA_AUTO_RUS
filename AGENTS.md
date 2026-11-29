@@ -29,7 +29,10 @@ run.bat                                             :: то же через venv
 ## Структура и границы
 
 - `src/china_auto_rus/core/` — бизнес-логика. **Без импортов PySide6.** Всё, что
-  можно протестировать без Qt, живёт здесь.
+  можно протестировать без Qt, живёт здесь. Внутри — домены: `scan/` (обход и
+  текст), `android/` (ARSC, AXML, APK, ресурсы, языки), `translate/` (шаблон,
+  сборка, RRO, подпись). На верхнем уровне остаются общие `models.py`,
+  `analyzer.py`, `report.py`, `adb.py`. Новый файл кладём в домен, а не в корень.
 - `src/china_auto_rus/ui/` — только Qt: окно, модели, вкладки, `QThread`-воркеры.
   Долгие операции — через `ui/workers.py::FunctionWorker`, не в GUI-потоке.
 - `src/china_auto_rus/profiles/` — данные автомобилей: один модуль на модель плюс
@@ -64,9 +67,9 @@ run.bat                                             :: то же через venv
   **байт-в-байт**. Проверка на реальном APK: `tools/check_arsc.py <apk>`.
   Если «РАСХОДИТСЯ» — этот APK не собирать, сначала разобраться.
 - **RRO**: строки писать в `res/values/strings.xml`, не в `values-ru`. `aapt2`
-  выбрасывает строки локали без default-значения. Генератор — `core/rro.py`.
+  выбрасывает строки локали без default-значения. Генератор — `core/translate/rro.py`.
 - **Пересборка APK** ломает вендорскую подпись — это ожидаемо, не «баг».
-  `core/apk_write.py` копирует все записи кроме `resources.arsc` без изменений;
+  `core/android/apk_write.py` копирует все записи кроме `resources.arsc` без изменений;
   порядок, сжатие и комментарий архива сохраняются.
 - **Android-инструменты**: `C:\Android` (JDK 17, build-tools 34.0.0, platform-tools).
   `apksigner`, `zipalign`, `aapt2`, `adb` — в пользовательском `PATH`; в текущей

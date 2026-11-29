@@ -16,7 +16,7 @@ from __future__ import annotations
 import struct
 from dataclasses import dataclass
 
-from china_auto_rus.core.arsc import ArscError, parse_string_pool
+from china_auto_rus.core.android.arsc import ArscError, parse_string_pool
 
 RES_XML_TYPE = 0x0003
 RES_XML_START_NAMESPACE_TYPE = 0x0100

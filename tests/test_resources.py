@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 
-from china_auto_rus.core.resources import (
+from china_auto_rus.core.android.resources import (
     DEFAULT_LANGUAGE,
     ResourceEntry,
     ResourceFile,

@@ -12,8 +12,8 @@ from pathlib import Path
 
 import pytest
 
-from china_auto_rus.core.axml import is_axml, parse_axml
-from china_auto_rus.core.resources import (
+from china_auto_rus.core.android.axml import is_axml, parse_axml
+from china_auto_rus.core.android.resources import (
     extract_from_zip,
     is_resource_candidate,
     parse_axml_strings,

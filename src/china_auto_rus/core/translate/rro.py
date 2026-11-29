@@ -17,7 +17,7 @@ from collections.abc import Iterable
 from dataclasses import dataclass
 from pathlib import Path
 
-from china_auto_rus.core.translation import TranslationRow
+from china_auto_rus.core.translate.translation import TranslationRow
 
 _NAME = re.compile(r"^[a-z_][a-z0-9_.]*$")
 _PACKAGE = re.compile(r"^[A-Za-z][A-Za-z0-9_.]*$")

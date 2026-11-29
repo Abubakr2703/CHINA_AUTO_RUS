@@ -14,10 +14,10 @@ import zipfile
 from collections.abc import Iterable
 from dataclasses import dataclass
 
-from china_auto_rus.core.apk_write import ApkWriteError, replace_resources
-from china_auto_rus.core.arsc import parse_arsc
-from china_auto_rus.core.arsc_write import ArscWriteError, replace_strings
-from china_auto_rus.core.translation import TranslationRow, build_replacements
+from china_auto_rus.core.android.apk_write import ApkWriteError, replace_resources
+from china_auto_rus.core.android.arsc import parse_arsc
+from china_auto_rus.core.android.arsc_write import ArscWriteError, replace_strings
+from china_auto_rus.core.translate.translation import TranslationRow, build_replacements
 
 RESOURCES_ARSC = "resources.arsc"
 

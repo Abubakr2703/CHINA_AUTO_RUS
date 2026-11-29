@@ -18,8 +18,8 @@ from collections.abc import Iterable, Sequence
 from dataclasses import dataclass
 from pathlib import Path
 
-from china_auto_rus.core.resources import ResourceEntry
-from china_auto_rus.core.strings import contains_cjk
+from china_auto_rus.core.android.resources import ResourceEntry
+from china_auto_rus.core.scan.strings import contains_cjk
 
 # Язык, на который переводим. Пока один — русский.
 TARGET_LANGUAGE = "ru"

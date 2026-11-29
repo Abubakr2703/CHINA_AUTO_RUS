@@ -6,8 +6,8 @@ from pathlib import Path
 
 import pytest
 
-from china_auto_rus.core.resources import ResourceEntry
-from china_auto_rus.core.translation import (
+from china_auto_rus.core.android.resources import ResourceEntry
+from china_auto_rus.core.translate.translation import (
     TARGET_LANGUAGE,
     TRANSLATION_HEADER,
     TranslationRow,

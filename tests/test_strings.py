@@ -5,7 +5,7 @@ from __future__ import annotations
 import random
 from pathlib import Path
 
-from china_auto_rus.core.strings import (
+from china_auto_rus.core.scan.strings import (
     contains_cjk,
     extract_strings,
     extract_strings_from_file,

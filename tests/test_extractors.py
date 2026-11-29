@@ -7,7 +7,8 @@ import zipfile
 from pathlib import Path
 
 from china_auto_rus.core.analyzer import analyze_entry
-from china_auto_rus.core.extractors import (
+from china_auto_rus.core.models import EncodingConfidence, FileEntry, FileKind
+from china_auto_rus.core.scan.extractors import (
     AMBIGUOUS_ENCODING,
     UNKNOWN_ENCODING,
     detect_encoding,
@@ -15,7 +16,6 @@ from china_auto_rus.core.extractors import (
     list_archive,
     read_text_preview,
 )
-from china_auto_rus.core.models import EncodingConfidence, FileEntry, FileKind
 
 
 def test_detect_encoding_utf8() -> None:

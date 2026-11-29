@@ -7,9 +7,9 @@ import zipfile
 
 import pytest
 
-from china_auto_rus.core.arsc import parse_arsc
-from china_auto_rus.core.build import BuildError, build_apk
-from china_auto_rus.core.translation import TranslationRow, build_replacements
+from china_auto_rus.core.android.arsc import parse_arsc
+from china_auto_rus.core.translate.build import BuildError, build_apk
+from china_auto_rus.core.translate.translation import TranslationRow, build_replacements
 from tests.arsc_fixture import build_sample
 
 

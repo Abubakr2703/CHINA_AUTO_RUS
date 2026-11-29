@@ -15,7 +15,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Literal
 
-from china_auto_rus.core.cjk_frequency import COMMON_CJK
+from china_auto_rus.core.scan.cjk_frequency import COMMON_CJK
 
 DEFAULT_MIN_LENGTH = 4
 DEFAULT_MAX_STRINGS = 20_000

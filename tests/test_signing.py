@@ -7,7 +7,7 @@ import zipfile
 
 import pytest
 
-from china_auto_rus.core.signing import (
+from china_auto_rus.core.translate.signing import (
     SigningError,
     is_signature_entry,
     strip_signatures,

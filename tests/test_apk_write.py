@@ -7,9 +7,9 @@ import zipfile
 
 import pytest
 
-from china_auto_rus.core.apk_write import ApkWriteError, replace_resources
-from china_auto_rus.core.arsc import parse_arsc
-from china_auto_rus.core.arsc_write import replace_strings
+from china_auto_rus.core.android.apk_write import ApkWriteError, replace_resources
+from china_auto_rus.core.android.arsc import parse_arsc
+from china_auto_rus.core.android.arsc_write import replace_strings
 from tests.arsc_fixture import build_sample
 
 MANIFEST = b"\x03\x00\x08\x00\x00\x00\x01\x00\x01\x00\x1c\x00manifest"

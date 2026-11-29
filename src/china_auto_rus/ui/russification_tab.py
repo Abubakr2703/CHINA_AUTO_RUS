@@ -25,11 +25,11 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from china_auto_rus.core.build import BuildError, BuildResult, build_apk
+from china_auto_rus.core.android.resources import extract_resources
 from china_auto_rus.core.report import human_size
-from china_auto_rus.core.resources import extract_resources
-from china_auto_rus.core.rro import RroError, RroOverlay, build_overlay, write_overlay
-from china_auto_rus.core.translation import (
+from china_auto_rus.core.translate.build import BuildError, BuildResult, build_apk
+from china_auto_rus.core.translate.rro import RroError, RroOverlay, build_overlay, write_overlay
+from china_auto_rus.core.translate.translation import (
     TranslationIssue,
     TranslationReport,
     check_translations,

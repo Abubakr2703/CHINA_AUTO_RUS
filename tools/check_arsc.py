@@ -15,8 +15,8 @@ import sys
 import zipfile
 from pathlib import Path
 
-from china_auto_rus.core.arsc import parse_arsc
-from china_auto_rus.core.arsc_write import ArscWriteError, rebuild_arsc, replace_strings
+from china_auto_rus.core.android.arsc import parse_arsc
+from china_auto_rus.core.android.arsc_write import ArscWriteError, rebuild_arsc, replace_strings
 
 
 def load_arsc(path: Path) -> bytes:

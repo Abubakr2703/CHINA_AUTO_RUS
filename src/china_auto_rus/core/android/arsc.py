@@ -19,7 +19,7 @@ from __future__ import annotations
 import struct
 from dataclasses import dataclass
 
-from china_auto_rus.core.locale import DEFAULT_LANGUAGE, normalize_language
+from china_auto_rus.core.android.locale import DEFAULT_LANGUAGE, normalize_language
 
 RES_STRING_POOL_TYPE = 0x0001
 RES_TABLE_TYPE = 0x0002

@@ -19,12 +19,12 @@ from china_auto_rus.config import (
     get_workspace_dir,
 )
 from china_auto_rus.core.analyzer import analyze_paths
-from china_auto_rus.core.build import BuildError, build_apk
+from china_auto_rus.core.android.resources import export_csv, extract_resources
 from china_auto_rus.core.report import human_size, save_report
-from china_auto_rus.core.resources import export_csv, extract_resources
-from china_auto_rus.core.rro import RroError, build_overlay, write_overlay
-from china_auto_rus.core.strings import contains_cjk, extract_strings_from_file
-from china_auto_rus.core.translation import (
+from china_auto_rus.core.scan.strings import contains_cjk, extract_strings_from_file
+from china_auto_rus.core.translate.build import BuildError, build_apk
+from china_auto_rus.core.translate.rro import RroError, build_overlay, write_overlay
+from china_auto_rus.core.translate.translation import (
     TranslationIssue,
     check_translations,
     export_translation_csv,

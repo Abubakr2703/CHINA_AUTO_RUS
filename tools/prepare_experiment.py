@@ -19,7 +19,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-from china_auto_rus.core.signing import SigningError, strip_signatures
+from china_auto_rus.core.translate.signing import SigningError, strip_signatures
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")

@@ -6,8 +6,8 @@ from pathlib import Path
 
 import pytest
 
-from china_auto_rus.core.rro import RroError, build_overlay, write_overlay
-from china_auto_rus.core.translation import TranslationRow
+from china_auto_rus.core.translate.rro import RroError, build_overlay, write_overlay
+from china_auto_rus.core.translate.translation import TranslationRow
 
 
 def _row(key: str, translation: str, original: str = "中文") -> TranslationRow:

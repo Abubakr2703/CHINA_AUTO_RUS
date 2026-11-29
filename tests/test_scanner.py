@@ -9,9 +9,9 @@ from pathlib import Path
 
 import pytest
 
-import china_auto_rus.core.scanner as scanner_module
+import china_auto_rus.core.scan.scanner as scanner_module
 from china_auto_rus.core.models import FileEntry, FileKind
-from china_auto_rus.core.scanner import _common_base, _relative, detect_kind, scan_paths
+from china_auto_rus.core.scan.scanner import _common_base, _relative, detect_kind, scan_paths
 
 
 def _write_tree(tmp_path: Path) -> None:

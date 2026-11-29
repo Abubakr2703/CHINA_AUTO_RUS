@@ -37,21 +37,26 @@ src/china_auto_rus/
 │   └── deepal_s07_2026_cn.py  # одна модель — один файл
 ├── core/             # бизнес-логика (без импортов PySide6)
 │   ├── models.py     # dataclasses: FileEntry, FileInsight, AnalysisReport
-│   ├── scanner.py    # обход, SHA-256, формат по magic bytes
-│   ├── extractors.py # текст, кодировки, ZIP/APK
-│   ├── strings.py    # поиск строк в бинарниках (UTF-8/UTF-16/GBK)
-│   ├── resources.py  # ключ → текст → язык, экспорт CSV
-│   ├── arsc.py       # разбор бинарной resources.arsc
-│   ├── arsc_write.py # пересборка таблицы и замена строк
-│   ├── apk_write.py  # замена resources.arsc внутри APK
-│   ├── build.py      # сборка APK из шаблона перевода
-│   ├── rro.py        # исходники RRO-оверлея
-│   ├── signing.py    # снятие старой подписи APK
-│   ├── axml.py       # разбор бинарного XML: манифест, layout
-│   ├── locale.py     # нормализация языковых кодов
-│   ├── translation.py# шаблон перевода, валидатор, дедупликация
 │   ├── analyzer.py   # оркестрация: scan → extract → report
-│   └── report.py     # JSON + Markdown
+│   ├── report.py     # JSON + Markdown
+│   ├── adb.py        # разбор вывода adb: pm path, devices
+│   ├── scan/         # обход файлов и текст
+│   │   ├── scanner.py      # обход, SHA-256, формат по magic bytes
+│   │   ├── extractors.py   # текст, кодировки, ZIP/APK
+│   │   ├── strings.py      # строки в бинарниках (UTF-8/UTF-16/GBK)
+│   │   └── cjk_frequency.py# частотный словарь CJK
+│   ├── android/      # форматы Android
+│   │   ├── arsc.py         # разбор бинарной resources.arsc
+│   │   ├── arsc_write.py   # пересборка таблицы и замена строк
+│   │   ├── axml.py         # разбор бинарного XML: манифест, layout
+│   │   ├── apk_write.py    # замена resources.arsc внутри APK
+│   │   ├── resources.py    # ключ → текст → язык, экспорт CSV
+│   │   └── locale.py       # нормализация языковых кодов
+│   └── translate/    # перевод и сборка
+│       ├── translation.py  # шаблон, валидатор, дедупликация
+│       ├── build.py        # сборка APK из шаблона перевода
+│       ├── rro.py          # исходники RRO-оверлея
+│       └── signing.py      # снятие старой подписи APK
 └── ui/
     ├── main_window.py       # окно, вкладки, меню, drag & drop
     ├── russification_tab.py # шаблон → проверка → сборка

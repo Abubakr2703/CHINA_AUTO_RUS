@@ -27,9 +27,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from xml.etree import ElementTree
 
-from china_auto_rus.core.arsc import parse_arsc
-from china_auto_rus.core.axml import is_axml, parse_axml
-from china_auto_rus.core.locale import (
+from china_auto_rus.core.android.arsc import parse_arsc
+from china_auto_rus.core.android.axml import is_axml, parse_axml
+from china_auto_rus.core.android.locale import (
     DEFAULT_LANGUAGE,
     is_known_language,
     normalize_language,

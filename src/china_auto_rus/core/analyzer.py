@@ -8,7 +8,6 @@ from collections.abc import Callable, Sequence
 from datetime import datetime
 from pathlib import Path
 
-from china_auto_rus.core.extractors import analyze_entry
 from china_auto_rus.core.models import (
     AnalysisReport,
     FileInsight,
@@ -17,7 +16,8 @@ from china_auto_rus.core.models import (
     Stage,
 )
 from china_auto_rus.core.report import build_report
-from china_auto_rus.core.scanner import (
+from china_auto_rus.core.scan.extractors import analyze_entry
+from china_auto_rus.core.scan.scanner import (
     DEFAULT_MAX_ERRORS,
     DEFAULT_MAX_FILES,
     DEFAULT_MAX_TOTAL_BYTES,

@@ -11,7 +11,7 @@ from pathlib import Path
 import pytest
 from PySide6.QtWidgets import QApplication, QFileDialog, QMessageBox
 
-from china_auto_rus.core.arsc import parse_arsc
+from china_auto_rus.core.android.arsc import parse_arsc
 from china_auto_rus.ui.russification_tab import RussificationTab
 from tests.arsc_fixture import build_sample
 

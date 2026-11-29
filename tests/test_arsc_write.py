@@ -7,8 +7,8 @@ from typing import Any
 
 import pytest
 
-from china_auto_rus.core.arsc import parse_arsc, parse_string_pool
-from china_auto_rus.core.arsc_write import (
+from china_auto_rus.core.android.arsc import parse_arsc, parse_string_pool
+from china_auto_rus.core.android.arsc_write import (
     ArscWriteError,
     rebuild_arsc,
     replace_strings,

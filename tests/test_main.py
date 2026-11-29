@@ -10,7 +10,7 @@ import pytest
 
 import china_auto_rus.__main__ as main_module
 from china_auto_rus import config
-from china_auto_rus.core.arsc import parse_arsc
+from china_auto_rus.core.android.arsc import parse_arsc
 from tests.arsc_fixture import build_sample
 
 

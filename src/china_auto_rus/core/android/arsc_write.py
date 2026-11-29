@@ -13,7 +13,7 @@ import struct
 from collections.abc import Iterator, Mapping, Sequence
 from dataclasses import dataclass
 
-from china_auto_rus.core.arsc import (
+from china_auto_rus.core.android.arsc import (
     MAX_ARSC_BYTES,
     RES_STRING_POOL_TYPE,
     RES_TABLE_PACKAGE_TYPE,

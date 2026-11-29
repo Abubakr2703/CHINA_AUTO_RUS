@@ -9,13 +9,13 @@ from __future__ import annotations
 import zipfile
 from pathlib import Path
 
-from china_auto_rus.core.arsc import (
+from china_auto_rus.core.android.arsc import (
     DEFAULT_LANGUAGE,
     ArscTable,
     parse_arsc,
     parse_string_pool,
 )
-from china_auto_rus.core.resources import extract_from_zip
+from china_auto_rus.core.android.resources import extract_from_zip
 from tests.arsc_fixture import (
     build_package,
     build_sample,
